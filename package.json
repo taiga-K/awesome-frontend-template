@@ -1,0 +1,25 @@
+{
+  "name": "awesome-frontend-template",
+  "version": "1.0.0",
+  "description": "Awesome frontend template",
+  "scripts": {
+    "lint:fsd": "steiger ./src",
+    "lint:fsd:watch": "steiger ./src --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taiga-K/awesome-frontend-template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/taiga-K/awesome-frontend-template/issues"
+  },
+  "homepage": "https://github.com/taiga-K/awesome-frontend-template#readme",
+  "devDependencies": {
+    "@feature-sliced/steiger-plugin": "^0.5.7",
+    "steiger": "^0.5.11"
+  }
+}
